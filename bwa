@@ -1,0 +1,166 @@
+local path = workspace.Terrain:FindFirstChild("Clouds")
+if path then
+    path:Destroy()
+    print("nuvem deletada ezezez")
+else
+    print("pola")    
+end
+
+local Atmosphere = game:GetService("Lighting").Atmosphere
+if Atmosphere then
+    Atmosphere.Density = 0
+    Atmosphere.Offset = 0
+    Atmosphere.Glare = 0
+    Atmosphere.Haze = 0
+    print("atmosfera deletada ezezez :>")
+else
+    print("pola:<")
+    
+end
+
+local stadium = workspace.Map["Floor/Roads"].Stadium
+for _, part in pairs(stadium:GetDescendants()) do
+    if part:IsA("BasePart") then
+        part.Material = Enum.Material.Snow
+        part.Color = Color3.fromRGB(300,300,300)
+        part.Transparency = 1
+    end
+end
+
+local lead = workspace.Map["Total Kills Leaderboard"]
+if lead then
+    lead:Destroy()
+    print("leaderboard removido ez")
+end
+
+local lead2 = workspace.Map["Total Kills Leaderboard Real"]
+if lead2 then
+    lead2:Destroy()
+    print("leaderboardreal removido ez")
+end
+
+local lead3 = workspace.Thrown["Donation Leaderboard"]
+if lead3 then
+    lead3:Destroy()
+    print("leaderboarddonation removido ezezez")
+end
+
+local Smoke = game:GetService("ReplicatedStorage").Resources.Smoke
+if Smoke then
+    Smoke:Destroy()
+    print("ez")
+else
+    print("1")
+end
+
+local s = game:GetService("ReplicatedStorage").Resources.UpSmoke
+if s then
+    s:Destroy()
+    print("ez")
+else
+    print("1")
+end
+
+local p = game:GetService("ReplicatedStorage").Resources.SpawnParticles
+if p then
+    p:Destroy()
+end
+
+local p = game:GetService("ReplicatedStorage").Resources.SmokeUpTwoTest
+if p then
+    p:Destroy()
+end
+
+local p = game:GetService("ReplicatedStorage").Resources.SmokeUpTest
+if p then
+    p:Destroy()
+end
+
+local p = game:GetService("ReplicatedStorage").Resources.SmokeSide
+if p then
+    p:Destroy()
+end
+
+local p = game:GetService("ReplicatedStorage").Resources.Wind
+if p then
+    p:Destroy()
+end
+
+local p = game:GetService("ReplicatedStorage").Resources.AllParticles
+if p then
+    p:Destroy()
+end
+
+local p = game:GetService("ReplicatedStorage").Resources.Fast
+if p then
+    p:Destroy()
+end
+
+local p = game:GetService("Lighting").Baseplate
+if p then
+    p:Destroy()
+end
+
+local p = game:GetService("Lighting").Dust
+if p then
+    p:Destroy()
+end
+
+local p = game:GetService("Lighting").SunRays
+if p then
+    p:Destroy()
+end
+
+local p = game:GetService("Lighting")["Clear Blue Sky"]
+if p then
+    p:Destroy()
+end
+
+local p = game:GetService("Lighting").Atmosphere
+if p then
+    p:Destroy()
+end
+
+local Main = workspace.Map.MainPart
+if Main then
+        Main.Material = Enum.Material.Carpet
+        Main.Color = Color3.fromRGB(99,95,98)
+end
+
+local Walls = workspace.Map.Walls
+
+-- bwa
+for _, obj in pairs(Walls:GetDescendants()) do
+    if obj:IsA("BasePart") then
+        obj.Transparency = 1  -- bwa
+    end
+end
+
+print("bwa")
+
+local GrassTop = workspace.Map.GrassTop
+
+-- Pega TODOS os objetos dentro da pasta Walls (filhos + subfilhos)
+for _, obj in pairs(GrassTop:GetDescendants()) do
+    if obj:IsA("BasePart") then
+        obj.Transparency = 1  -- bwa
+    end
+end
+
+print("bwa")
+
+local main = workspace.Map.MainPart
+if main then
+    main.Transparency = 1
+end
+
+local treesFolder = workspace.Map.Trees
+
+for _, obj in pairs(treesFolder:GetDescendants()) do
+    if obj:IsA("BasePart") then
+        obj.Transparency = 1  -- bwa
+        print("Árvore transparente: " .. obj.Name)
+    end
+end
+
+print("bwa")
